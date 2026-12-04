@@ -2,7 +2,7 @@
 
 ![Estado](https://img.shields.io/badge/Estado-Em%20Desenvolvimento-yellow?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/UNIKIVI-Inteligência%20Artificial%20I-0f6e4f?style=for-the-badge)
-![Canal](https://img.shields.io/badge/Canal-WhatsApp%20(Twilio)-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+
 
 > **Agente de IA para pré-triagem inicial de sintomas, ajudando a comunidade do Uíge a identificar sinais de alarme e a saber quando e onde procurar atendimento médico urgente.**
 
