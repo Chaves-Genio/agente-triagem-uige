@@ -28,9 +28,9 @@ Muitos cidadãos no Município do Uíge enfrentam dúvidas sobre a gravidade dos
 | :--- | :--- | :--- |
 | **Interface** | **HTML e CSS** | Página web para interação por texto com os utilizadores. |
 | **Backend** | **n8n, Javascript** | Orquestração dos webhooks, validação de regras clínicas e gestão de sessões. |
-| **Inteligência Artificial** | **Claude API** | Processamento de linguagem natural, recolha estruturada de sintomas e geração de respostas empáticas. |
-| **Base de Dados** | **Google Sheets** | Armazenamento anónimo das triagens, registo de unidades de saúde do Uíge e histórico de sessão. |
-| **Alojamento (Deploy)** | **Netlifly** | Infraestrutura cloud para execução contínua da API e integração com o Twilio. |
+| **Inteligência Artificial** | **Assistente n8n** | Processamento de linguagem natural, recolha estruturada de sintomas e geração de respostas empáticas. |
+| **Base de Dados** | **Google Sheets, n8n** | Armazenamento anónimo das triagens, registo de unidades de saúde do Uíge e histórico de sessão. |
+| **Alojamento (Deploy)** | **Netlifly** | Plataforme de hospedagem gratuíta(fase de testes) |
 
 ---
 
