@@ -8,6 +8,8 @@
 
 ---
 
+Link: https://harmonious-fairy-cf0990.netlify.app/
+
 ## Sobre o Projecto
 
 O **Agente Pré-Triagem de Sintomas — Uíge(Agente Nakama)** é um assistente conversacional desenvolvido no âmbito da disciplina de **Inteligência Artificial I** da **Universidade Kimpa Vita (UNIKIVI)**. 
