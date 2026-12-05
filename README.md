@@ -8,6 +8,8 @@
 
 ---
 
+Orientador: Nkanga Pedro, Msc.
+
 Link: https://harmonious-fairy-cf0990.netlify.app/
 
 ## Sobre o Projecto
