@@ -7,8 +7,9 @@
 > **Agente de IA para pré-triagem inicial de sintomas, ajudando a comunidade do Uíge a identificar sinais de alarme e a saber quando e onde procurar atendimento médico urgente.**
 
 ---
-Autores: Império Nakama.
-Orientador: Nkanga Pedro, Msc.
+**Autores: Império Nakama.**
+
+**Orientador: Nkanga Pedro, Msc.**
 
 Link: https://harmonious-fairy-cf0990.netlify.app/
 
